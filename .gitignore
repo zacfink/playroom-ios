@@ -1,0 +1,6 @@
+build/
+*.xcodeproj/
+local.env
+.DS_Store
+Playroom/Web/
+Playroom/Info.plist
